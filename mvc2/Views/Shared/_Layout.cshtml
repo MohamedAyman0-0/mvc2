@@ -1,0 +1,43 @@
+﻿﻿
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Index</title>
+    <link href="/lib/bootstrap/css/bootstrap.css " rel=" stylesheet" />
+    @*     <link rel="Stylesheet " href="<link rel=" stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA==" crossorigin="anonymous" referrerpolicy="no-referrer" />" />
+ *@
+</head>
+<body>
+    <header>
+        <center>
+            <nav class=" mt-5">
+                @*  1.Html Tags | Static Html *@
+                <a href="/Home/Index" class="btn btn-primary m-2"> Home </a>
+                @*       2.Html Helpers | Server-Side*@ 
+@*                 <a href="/Home/Privacy" class="btn btn-Warning m-2"> Privacy </a>*@
+                @Html.ActionLink(linkText: "Privacy", actionName: "Privacy", controllerName: "Home", routeValues: null, htmlAttributes: new { @class = "btn btn-Warning m-2" })
+
+                @*3.Tag Helpers*@
+                @*     <a href="/Home/About Us" class="btn btn-success m-2"> About Us </a> *@
+                <a asp-controller="Home" asp-action="AboutUs" class="btn btn-success m-2">About Us </a>
+                <a href="/Home/Contact Us" class="btn btn-secondary m-2"> Contact Us </a>
+                <a href="/Account/Sign In" class="btn btn-info m-2"> Sign In </a>
+                <a href="/Account/Register" class="btn btn-danger m-2"> Register </a>
+
+            </nav>
+        </center>
+    </header>
+    <div>
+        @RenderBody()
+        <footer>
+            <center>
+                <div class="mt-2">
+                    <p> CopyRights &copy; Route @DateTime.Now.Year </p>
+                </div>
+            </center>
+        </footer>
+    </div>
+</body>
+</html>
