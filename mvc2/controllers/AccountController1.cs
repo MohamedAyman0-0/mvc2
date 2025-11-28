@@ -9,7 +9,7 @@ namespace mvc2.controllers
         }
         public IActionResult Register()
         {
-            return View();
+            return View(); 
         }
     }
 }
