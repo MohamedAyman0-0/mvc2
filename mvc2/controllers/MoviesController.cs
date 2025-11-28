@@ -3,7 +3,7 @@ using mvc2.Models;
 
 namespace mvc2.controllers
 {
-    public class MoviesController : Controller
+    public class MoviesController : Controller 
     {
         //baseUrl/movies/DeleteMovie
         [NonAction]
