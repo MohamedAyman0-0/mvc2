@@ -15,7 +15,7 @@ namespace mvc2.controllers
         }
 
         public IActionResult privacy() 
-        {
+        { 
             return View();
         }
         public IActionResult AboutUs()
